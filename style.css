@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+img {
+  vertical-align: middle;
+  max-width:100% ;
+  height: auto;
+}
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #d0eaff;
+  }
+  
+  .konteyner {
+    padding: 20px;
+    height: 100svh;
+  }
+  
+  .mahsulot-qutisi {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .kichik-rasmlar {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .kichik-rasmlar img {
+    width: 60px;
+    cursor: pointer;
+    border: 2px solid transparent;
+  }
+  
+  .asosiy-rasm img {
+    width: 250px;
+  }
+  
+  .malumotlar {
+    max-width: 300px;
+  }
+  
+  .rang-tanlash button {
+    width: 25px;
+    height: 25px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .rang1 {
+    background-color: #aaa;
+    transition: 0.2s all linear;
+  }
+  .rang2 {
+    background-color: aqua;
+    transition: 0.2s all linear;
+  } 
+  .rang3 {
+    background-color: red;
+    transition: 0.2s all linear;
+  } 
+  .rang4 {
+    background-color: black;
+    transition: 0.2s all linear;
+  } 
+  .rang5 {
+    background-color:lime;
+    transition: 0.2s all linear;
+  } 
+  .rang1:hover {
+    border: 2px solid black;
+    box-shadow: 0 0 3px 3px;
+  }
+  .rang2:hover {
+    border: 2px solid red;
+    box-shadow: 0 0 3px 3px;
+  }
+  .rang3:hover {
+    border: 2px solid blue;
+    box-shadow: 0 0 3px 3px;
+  }
+  .rang4:hover {
+    border: 2px solid teal;
+    box-shadow: 0 0 3px 3px;
+  }
+  .rang5:hover {
+    border: 2px solid sandybrown;
+    box-shadow: 0 0 3px 3px;
+  }
+  .turlar button {
+    margin: 5px 5px 5px 0;
+    padding: 5px 10px;
+    border: 1px solid #aaa;
+    cursor: pointer;
+  }
+  .turlar button:hover {
+    transition: 0.2s all linear;
+    border: 2px solid teal;
+    border-radius: 5px;
+    box-shadow: 0 0 3px 3px;
+  }
+  
+  .turlar button.aktiv {
+    background-color: black;
+    color: white;
+  }
+  
+  .miqdor {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .miqdor button {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .sotib-ol {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  .aktiv {
+    border: 3px solid black;
+    box-shadow: 0 0 5px 5px;
+  }
+  .kamaytirish [disabled] {
+    cursor: not-allowed;
+  }
